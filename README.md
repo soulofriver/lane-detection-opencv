@@ -8,7 +8,7 @@ Features:
 - Hough Line Transform for line detection
 - Averaging detected lines for smooth lane representation
 
-How it Works
+How it Works?
 
 1. Read video frames using OpenCV
 2. Convert frame to grayscale
